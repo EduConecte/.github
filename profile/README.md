@@ -13,13 +13,6 @@
 
 **Transformando a gestão educacional com tecnologia acessível, moderna e humana.**
 
-[Sobre Nós](#-quem-somos) •
-[Nossa Missão](#-nossa-missão) •
-[Projetos](#-nossos-projetos) •
-[Tecnologias](#-stack-tecnológica) •
-[Contribua](#-como-contribuir) •
-[Contato](#-contato)
-
 </div>
 
 ---
